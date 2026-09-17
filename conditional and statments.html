@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>conditional and statements </title>
+</head>
+<body>
+<h1>conditions </h1>
+age:
+<input type="text" id="myinput">
+<button onclick="checkinput()">clickme </button>
+<br>
+<br>
+district
+<select id="district">
+    <option value="colombo">colombo</option>
+    <option value="ratnapura">ratnapura</option>    
+    <option value="kaluthara">kaluthara</option>
+    <option value="gampha">gampha</option>
+    <option value="kandy">kandy</option>
+    <option value="galle">galle</option>
+    <option value="batticola">batticola</option>
+    <option value="hikkaduwa">hikkaduwa</option>
+</select>
+<button onclick="checkdistrict()">check district</button>
+<script>
+    function checkinput() {
+
+    
+        let age = document.getElementById("myinput").value;
+        console.log("Age is: " + age);
+    if (age >= 18) {
+       console.log("older than 18");
+     } else {
+        console.log("younger than 18");
+    }
+    }
+    function checkdistrict() {
+
+        let district= document.getElementById("district").value;
+        
+        switch (district) {
+            case "colombo":
+                console.log("capital city");
+                break;
+            case "ratnapura":
+                console.log("city of gems");
+                break;
+            case "kaluthara":
+                console.log("city of coconut");
+                break;
+            case "gampha":
+                console.log("city of gampha");
+                break;
+            case "kandy":
+                console.log("city of kandy");
+                break;
+            case "galle":
+                console.log("city of galle");
+                break;
+            case "batticola":
+                console.log("city of batticola"); 
+                break;
+            default:
+                console.log("getout of sri lanka");
+                
+        }
+    }
+</script>
+
+</body>
+</html>       
