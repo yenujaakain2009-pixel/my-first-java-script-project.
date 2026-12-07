@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>comparision and logical operations </title>
+</head>
+<h1>comparision and logical operations </h1>
+<body>
+    <label for="input1">Input 1:</label>
+    <input type="text" id="input1">
+    <br>
+    <br>
+    <label for="input2">Input 2:</label>
+    <br>
+    <input type="text" id="input2"> 
+    <br>
+    <br>
+    <button onclick="compare()">Compare</button>
+    <div id="result"></div>
+    <script>                                                                       
+         function compare() {
+             let val1 = document.getElementById("input1").value;
+            let val2 = document.getElementById("input2").value;
+            val1 = parseFloat(val1);
+            val2 = parseFloat(val2);    
+            console.log("inputs: " ,typeof val1,typeof val2);
+            
+             let output = '  ';
+             if (val1 == val2) {
+             output = "input1 == input2  <br>";
+            }
+            if (val1 === val2) {
+                output+= "input1 === input2  <br>";  
+            }  
+             if (val1!==val2){
+                output+="input1!= input2 <br>";
+            } 
+
+              if (val1>val2){
+                output+="input1> input2 <br>";
+            }
+              if (val1<val2){
+                output+="input1< input2 <br>";
+            } 
+            
+              if (val1>=val2){
+                output+="input1>= input2 <br>";  
+            }
+              if (val1<=val2){
+                output+="input1<= input2 <br>";  
+            }
+              if (val1 && val2){
+                output+="input1 && input2 <br>";  
+            }
+            if (val1 || val2){
+                output+="input1>10 or  input2>10 <br>";  
+            }
+            if ((!val1)){
+                output+="input1>10 and input2>10 AND input1>input2 <br>";  
+            }
+              
+
+        
+            document.getElementById("result").innerHTML = output;
+              }
+
+
+
+             
+
+</script>
+</body>
+</html> 
+           
